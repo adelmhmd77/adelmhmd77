@@ -1,8 +1,8 @@
 {
  "user": "adelmhmd77",
- "total": 673,
- "current_streak": 59,
- "longest_streak": 59,
+ "total": 674,
+ "current_streak": 60,
+ "longest_streak": 60,
  "best_day": {
   "date": "2026-12-09",
   "level": 4,
@@ -22,7 +22,7 @@
   "2026-10": 75,
   "2026-11": 98,
   "2026-12": 117,
-  "2027-01": 0
+  "2027-01": 1
  },
  "days": [
   {
@@ -1872,6 +1872,11 @@
   },
   {
    "date": "2027-01-01",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2027-01-02",
    "level": 0,
    "count": 0
   }
